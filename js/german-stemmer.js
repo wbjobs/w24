@@ -174,24 +174,15 @@ export default class extends B {
 
     /** @return {boolean} */
     #r_mark_regions() {
-        let /** number */ I_x;
         this.#I_p1 = this.limit;
         this.#I_p2 = this.limit;
-        const /** number */ v_1 = this.c;
-        if (this.c + 3 > this.limit) return false;
-        this.c += 3;
-        I_x = this.c;
-        this.c = v_1;
+        // Find p1: scan past first vowel group, then past following consonant group
         if (!this.go_out_grouping(g_v, 97, 252)) return false;
         this.c++;
         if (!this.go_in_grouping(g_v, 97, 252)) return false;
         this.c++;
         this.#I_p1 = this.c;
-        // deno-lint-ignore no-unused-labels
-        lab0: {
-            if (this.#I_p1 >= I_x) break lab0;
-            this.#I_p1 = I_x;
-        }
+        // Find p2: scan past second vowel group, then past following consonant group
         if (!this.go_out_grouping(g_v, 97, 252)) return false;
         this.c++;
         if (!this.go_in_grouping(g_v, 97, 252)) return false;
