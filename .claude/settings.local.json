@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node _verify_german.mjs)",
+      "Bash(deno --version)",
+      "Bash(cp js/base-stemmer.js _base_tmp.mjs)",
+      "Bash(cp js/german-stemmer.js _german_tmp.mjs)",
+      "Bash(ls _*.mjs)"
+    ]
+  }
+}
