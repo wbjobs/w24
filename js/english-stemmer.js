@@ -32,7 +32,10 @@ const a_2 = [
 const a_3 = [
     ["succ", 1],
     ["proc", 1],
-    ["exc", 1]
+    ["exc", 1],
+    ["de", 1],
+    ["ne", 1],
+    ["re", 1]
 ];
 
 const a_4 = [

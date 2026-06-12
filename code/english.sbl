@@ -87,6 +87,7 @@ backwardmode (
                     R1
                     among (
                         'proc' 'exc' 'succ'
+                        'de' 'ne' 're'
                             (atlimit)
                     ) or (
                         <-'ee'

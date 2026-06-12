@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(find E:/claudeCoding/my-worktrees/w24-2/opus-bench-w24-2-opus-20260612-153855/ -type f -path *test* -o -path *Test* -o -path *voc* -o -path *output*)",
+      "Bash(find E:/claudeCoding/my-worktrees/w24-2/qwen-bench-w24-2-qwen-20260612-153855/ -type f -name *.sbl -o -name *.js -o -name *.tt)",
+      "Bash(node test.mjs)"
+    ]
+  }
+}
