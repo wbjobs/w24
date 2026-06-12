@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node test-russian3.mjs)",
+      "Bash(node -e \":*)",
+      "Bash(node test-detailed.mjs)",
+      "Bash(node test-final.mjs)",
+      "Bash(cd:*)"
+    ]
+  }
+}

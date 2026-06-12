@@ -138,8 +138,10 @@ backwardmode (
     define verb as (
         [substring] among (
             '{l}{a}' '{n}{a}' '{e}{t}{e}' '{i`}{t}{e}' '{l}{i}' '{i`}'
-            '{l}' '{e}{m}' '{n}' '{l}{o}' '{n}{o}' '{e}{t}' '{iu}{t}'
+            '{l}' '{e}{m}' '{n}' '{l}{o}' '{n}{o}'
+            '{iu}{t}'
             '{n}{y}' '{t}{'}' '{e}{sh}{'}'
+            '{e}{t}'
 
             '{n}{n}{o}'
                 ('{a}' or '{ia}' delete)

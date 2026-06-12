@@ -90,7 +90,7 @@ const a_4 = [
     ["\u043D\u043E", 1],
     ["\u0435\u043D\u043E", 2, 1],
     ["\u043D\u043D\u043E", 1, 2],
-    ["\u0435\u0442", 1],
+    ["\u0435\u0442", 2],
     ["\u0443\u0435\u0442", 2, 1],
     ["\u0438\u0442", 2],
     ["\u044B\u0442", 2],
@@ -358,6 +358,7 @@ export default class extends B {
 
     /** @return {boolean} */
     #stem() {
+        // Normalise ё (U+0451) to е (U+0435).
         const /** number */ v_1 = this.c;
         // deno-lint-ignore no-unused-labels
         lab0: {
