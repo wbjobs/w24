@@ -42,6 +42,7 @@ export default class BaseStemmer {
         this.limit_backward   = other.limit_backward;
         this.bra              = other.bra;
         this.ket              = other.ket;
+        this.af               = other.af;
     }
 
     /**
