@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node __tmp_russian_test.mjs)"
+    ]
+  }
+}
