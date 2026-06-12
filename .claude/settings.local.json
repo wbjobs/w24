@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find . -maxdepth 2 -name snowball* -type f)",
+      "Bash(command -v node)",
+      "Bash(command -v deno)",
+      "Bash(deno --version)"
+    ]
+  }
+}
